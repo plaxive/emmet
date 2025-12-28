@@ -1,0 +1,40 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+
+}
+
+:root{
+  --accent: #d4af37;
+  --black-bg: #181b25;
+  --gray: #525866;
+  --alert: #fb3748;
+  --sucess: #36c500;
+  --white: #ffffff;
+  --black-sd: #282828;
+
+  /* font */
+
+  --heading: 48px;
+  --sub-heading: 40px;
+  --body: 18px;
+  --dungeon: Dungeon depths;
+  --satoshi: satoshi;
+  --poppins: "Poppins", sans-serif;
+  --vintage: "UnifrakturCook", cursive;
+  --boogle: "BBH Bogle", sans-serif;
+  
+}
+body{
+  margin: 0;
+  padding: 0;
+  background: var(--black-bg);
+  color: var(--white);
+  font-size: var(body);
+  font-family: var(--poppins);                                               
+}
+.body-container{
+  max-width: 100vw;
+  overflow: hidden;
+}
